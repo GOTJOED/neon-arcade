@@ -1,0 +1,9 @@
+{
+  "name": "neon-arcade",
+  "version": "1.0.0",
+  "description": "LAN multiplayer mini-game arcade (14 games, AI players, rooms). Zero dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}

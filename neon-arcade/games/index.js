@@ -1,0 +1,14 @@
+'use strict';
+const chess = require('./chess');
+const [connect4, reversi, uttt, dots] = require('./boards');
+const [poker, solitaire] = require('./cards');
+const uno = require('./uno');
+const wordgrid = require('./wordgrid');
+const tetris = require('./tetris');
+const cycles = require('./cycles');
+const logos = require('./logos');
+const [quickdraw, mines] = require('./party');
+const [battleship, memory, blitz, codebreaker] = require('./others');
+const list = [chess, poker, uno, solitaire, wordgrid, tetris, cycles, connect4, reversi, uttt, dots, battleship, mines, memory, blitz, logos, quickdraw, codebreaker];
+const map = {}; for (const g of list) map[g.id] = g;
+module.exports = { list, map };
